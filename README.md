@@ -75,3 +75,4 @@ Yes, but install to a separate library folder and point each version at its own 
 Metropolis Ark 2 is a sample library from Orchestral Tools. Windows, VST and VST3 are trademarks of their respective owners. Sample content, patch names and library structure belong to Orchestral Tools; this page describes releases and upgrade steps only.
 
 <!-- m:91982f1b2b -->
+
